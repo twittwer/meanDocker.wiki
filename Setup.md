@@ -7,8 +7,8 @@
 ## Project Setup
 
 1. Clone the repository
-  * `git clone https://github.com/twittwer/ase16.git`
-  * `cd ase16`
+  * `git clone https://github.com/twittwer/meanDocker.git`
+  * `cd meanDocker`
 
 2. Install Dependencies
   * `cd ./backend && npm install`
