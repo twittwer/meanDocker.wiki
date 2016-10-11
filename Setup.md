@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * Docker & Docker-Compose
-  * Installation for [Windows](xyz)
+  * Installation for [Windows](https://github.com/twittwer/meanDocker/wiki/Setup#docker-installation-for-windows)
 * Node & NPM
 
 ## Project Setup
@@ -32,6 +32,6 @@
   * `{{DockerVM IP}} local`
   * `{{DockerVM IP}} api.local`
 
-5. Start Project Setup
+5. Start [Project Setup](https://github.com/twittwer/meanDocker/wiki/Setup#project-setup)
 
 > Projects Docker Files had to be in the User directory
